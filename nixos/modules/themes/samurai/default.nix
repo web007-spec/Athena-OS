@@ -19,7 +19,7 @@ in
       }
     ];
   environment.systemPackages = with pkgs; [
-    (callPackage ../../../pkgs/themes/athena-samurai-theme/package.nix { })
+    (callPackage ../../../pkgs/themes/athena-cyan-base/package.nix { })
   ];
 
   home-manager.users.${username} = { pkgs, ...}: {
