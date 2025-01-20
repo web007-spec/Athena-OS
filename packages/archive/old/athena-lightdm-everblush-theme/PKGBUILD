@@ -1,5 +1,5 @@
 pkgname=athena-lightdm-everblush-theme
-pkgver=r516.24d43155
+pkgver=r534.fe7713db
 pkgrel=1
 pkgdesc='LightDM GTK theme for gtk-greeter with a Everblush look'
 arch=('any')
@@ -12,7 +12,7 @@ source=("git+https://github.com/alvatip/Nordzy-icon"
         "$pkgname.tar.gz")
 sha512sums=('SKIP'
             'f39efd5289beacf4e5bd0165c057aaa4904a034a7c3bbc8a563f244e5bcf534f2e902b1b1d24c461e6f569223df6905ac2ab95555e3fded4bc3d93bdff945599'
-            '89c279abe40b6a41d6b8ee15004be4294e9d92690d7b114d328c4a69adacc514b4119802803f6bbff750cb68aa37a377285ea40e9c597990edb35f5af806955d')
+            '77734fbae5cb2b87788af3646ec0a62a31e98be238d63dfe476e294bd941c3a6b999b58f5f479373adcada9ace3806184a46b271112990f4ec54261ba245930c')
 
 pkgver() {
     cd Nordzy-icon
